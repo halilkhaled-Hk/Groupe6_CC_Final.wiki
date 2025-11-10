@@ -26,9 +26,10 @@ Bienvenue dans le wiki du TP. Ce projet vous guide du travail collaboratif jusqu
 # Structure du Projet
 ```
 ProjetAPI/
-├── main.py
-├── models.py
-├── db.json
+├── .github/
+│   └── workflows/
+│       ├── llm-review.yml
+│       └── ci.yml
 ├── routes/
 │   ├── post_project.py
 │   ├── get_projects.py
@@ -37,12 +38,24 @@ ProjetAPI/
 │   ├── delete_project.py
 │   ├── get_projects_by_course.py
 │   └── __init__.py
+├── main.py
+├── models.py
+├── db.json
 ├── .pre-commit-config.yaml
+├── .gitignore
 ├── requirements.txt
 └── README.md
 ```
 
 ## Description des fichiers
+
+### Dossier .github/workflows/
+
+#### llm-review.yml
+Workflow GitHub Actions pour la revue de code automatisée par LLM (Large Language Model).
+
+#### ci.yml
+Workflow GitHub Actions pour l'intégration continue (tests automatiques, linting, etc.).
 
 ### Fichiers principaux
 
@@ -82,6 +95,9 @@ Fichier d'initialisation du package routes.
 
 #### .pre-commit-config.yaml
 Configuration des hooks pre-commit pour maintenir la qualité du code.
+
+#### .gitignore
+Liste des fichiers et dossiers à ignorer par Git (venv, __pycache__, etc.).
 
 #### requirements.txt
 Liste des dépendances Python nécessaires au projet.
