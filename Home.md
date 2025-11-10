@@ -23,7 +23,7 @@ Bienvenue dans le wiki du TP. Ce projet vous guide du travail collaboratif jusqu
 - publier une Release officielle
 
 
-# Structure du Projet
+# 📁 Structure du Projet
 ```
 ProjetAPI/
 ├── .github/
@@ -47,60 +47,40 @@ ProjetAPI/
 └── README.md
 ```
 
-## Description des fichiers
+## 📝 Description des fichiers
 
-### Dossier .github/workflows/
+### ⚙️ GitHub Workflows
 
-#### llm-review.yml
-Workflow GitHub Actions pour la revue de code automatisée par LLM (Large Language Model).
+| Fichier | Description |
+|---------|-------------|
+| `llm-review.yml` | Revue de code automatisée par LLM |
+| `ci.yml` | Intégration continue (tests, linting) |
 
-#### ci.yml
-Workflow GitHub Actions pour l'intégration continue (tests automatiques, linting, etc.).
+### 🎯 Fichiers principaux
 
-### Fichiers principaux
+| Fichier | Description |
+|---------|-------------|
+| `main.py` | Point d'entrée de l'application FastAPI |
+| `models.py` | Modèles de données Pydantic |
+| `db.json` | Base de données JSON locale |
 
-#### main.py
-Point d'entrée principal de l'application FastAPI. Configure le serveur et enregistre toutes les routes.
+### 🛣️ Routes API
 
-#### models.py
-Définit les modèles de données Pydantic utilisés pour la validation des requêtes et réponses.
+| Fichier | Description |
+|---------|-------------|
+| `post_project.py` | Créer un nouveau projet |
+| `get_projects.py` | Récupérer tous les projets |
+| `get_project_by_id.py` | Récupérer un projet par ID |
+| `update_grade.py` | Mettre à jour la note d'un projet |
+| `delete_project.py` | Supprimer un projet |
+| `get_projects_by_course.py` | Filtrer les projets par cours |
+| `__init__.py` | Initialisation du package routes |
 
-#### db.json
-Base de données JSON locale pour le stockage des projets.
+### 🔧 Configuration
 
-### Dossier routes/
-
-#### post_project.py
-Route pour créer un nouveau projet.
-
-#### get_projects.py
-Route pour récupérer la liste de tous les projets.
-
-#### get_project_by_id.py
-Route pour récupérer un projet spécifique par son ID.
-
-#### update_grade.py
-Route pour mettre à jour la note d'un projet.
-
-#### delete_project.py
-Route pour supprimer un projet.
-
-#### get_projects_by_course.py
-Route pour filtrer les projets par cours.
-
-#### __init__.py
-Fichier d'initialisation du package routes.
-
-### Fichiers de configuration
-
-#### .pre-commit-config.yaml
-Configuration des hooks pre-commit pour maintenir la qualité du code.
-
-#### .gitignore
-Liste des fichiers et dossiers à ignorer par Git (venv, __pycache__, etc.).
-
-#### requirements.txt
-Liste des dépendances Python nécessaires au projet.
-
-#### README.md
-Documentation principale du projet.
+| Fichier | Description |
+|---------|-------------|
+| `.pre-commit-config.yaml` | Hooks pre-commit pour la qualité du code |
+| `.gitignore` | Fichiers ignorés par Git |
+| `requirements.txt` | Dépendances Python |
+| `README.md` | Documentation principale |
