@@ -60,4 +60,3 @@ Pour vérifier que tout fonctionne correctement :
    Vous devriez voir le message suivant :
    ```json
    {"message": "Bienvenue sur ProjetAPI - FastAPI"}
-
