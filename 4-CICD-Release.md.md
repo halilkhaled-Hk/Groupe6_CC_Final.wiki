@@ -48,5 +48,6 @@ git tag v1.0.0
 git push origin v1.0.0
 Créer la Release sur GitHub avec notes de version.
 
+
 ⬅️ Retour : [3️⃣ Git Flow & Développement](./3-GitFlow-Developpement.md)  
 ⬅️ Retour : [Accueil](./Home.md)
