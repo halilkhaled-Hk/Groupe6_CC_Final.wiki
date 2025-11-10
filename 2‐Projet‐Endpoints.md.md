@@ -4,8 +4,7 @@ Vous développerez une API permettant de gérer des projets étudiants.
 
 ---
 
-## 🧪 Technologie au choix
-- **Option A** : Node.js + Express + Zod
+## 🧪 Technologie choisie
 - **Option B** : FastAPI + Pydantic
 
 📁 Stockage : `db.json` (pas de base de données)
