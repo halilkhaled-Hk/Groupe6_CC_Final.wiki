@@ -32,7 +32,7 @@
 
 ---
 
-## 📊 [Statistiques](./7-Statistiques.md)
+## 📊 [Statistiques](./Statistiques.md)
 > Taux de participation, contributions et captures d’écran de validation.
 
 ---
